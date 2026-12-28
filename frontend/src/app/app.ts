@@ -1,0 +1,10 @@
+import { Component } from '@angular/core';
+import { Page } from './components/shared/page/page';
+
+@Component({
+  selector: 'app-root',
+  styleUrl: './app.css',
+  templateUrl: './app.html',
+  imports: [Page],
+})
+export class App {}
