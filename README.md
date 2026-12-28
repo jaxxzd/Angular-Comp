@@ -1,8 +1,8 @@
-## Projeto *Angular Comp*
+## Projeto *AngularComp*
 
 Projeto de Angular desenvolvido na sua versão 22, com a sua estrutura componentizada, baseada na construção independente dos componentes, construída com o HTML, CSS, SCSS e TS (TypeScript).
 
-## Funcionamento *Angular Comp*
+## Funcionamento *AngularComp*
 
 Para funcionar o projeto e ver como todo fluxo do projeto funciona, primeiramente é recomendado que você utilize o node na versão 26.15.1 e o Angular na versão 22.3, pois foi utilizada a forma de aplicação componentizada, a estrutura mais recente de estruturar e desenvolver aplicações com Angular.
 
@@ -25,7 +25,7 @@ Caso queira criar um novo service, utilize o comando:
 - `npx ng g s nome-do-service` (Sem o CLI instalado)
 - `ng g s nome-do-service` (Com o CLI instalado)
 
-## Inicialização *Angular Comp*
+## Inicialização *AngularComp*
 
 Para rodar o frontend do Projeto, execute o comando no terminal:
 
@@ -38,7 +38,7 @@ Ou
 - `cd frontend` (Entra na pasta que possui o Angular instalado)
 - `npm start`
 
-## Tecnologias utilizadas *Angular Comp*
+## Tecnologias utilizadas *AngularComp*
 
 - Angular
 - Node
@@ -49,7 +49,7 @@ Ou
 - Git
 - Angular Material
 
-## Estrutura de arquivos *Angular Comp*
+## Estrutura de arquivos *AngularComp*
 
 ```
 Angular-Comp/
